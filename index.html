@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyubin Choi — Portfolio</title>
+  <meta name="description" content="Kyubin (Kevin) Choi — Applied Mathematics &amp; Statistics, Stony Brook University. Projects in quantitative research and applied automation.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Kyubin <span class="name-en">(Kevin)</span> Choi</h1>
+      <p class="tagline">Applied Mathematics &amp; Statistics @ Stony Brook University</p>
+      <p class="bio">
+        Undergraduate researcher working on numerical methods for differential equations and
+        applied machine learning for quantitative finance. Outside of research, I build small
+        automation tools and data-driven side projects.
+      </p>
+      <div class="links">
+        <a href="mailto:kyubin.choi@stonybrook.edu">Email</a>
+        <a href="https://github.com/kyubinchoi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kyubin-choi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-body">
+            <h3>🗞️ 뉴스한입 <span class="project-en">(News Digest)</span></h3>
+            <p>
+              A newsletter-style web app that pulls daily headlines from major English news
+              RSS feeds and uses the Claude API to generate easy-English summaries paired with
+              Korean explanations and vocabulary — built for casual news reading and English study.
+            </p>
+            <ul class="tech-tags">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLAlchemy</li>
+              <li>Claude API</li>
+              <li>PostgreSQL</li>
+              <li>APScheduler</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a href="https://news-digest-nhyy.onrender.com" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            <a href="https://github.com/kyubinchoi/news-digest" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body">
+            <h3>💱 Auto FX Buy</h3>
+            <p>
+              An automated trading tool that watches the USD/KRW exchange rate and places buy
+              orders for a KRW-listed USD futures ETF through the Korea Investment &amp; Securities
+              (KIS) Open API when the rate drops below a configured threshold. Ships with dry-run
+              and paper-trading safety modes to verify behavior before any real order goes out.
+            </p>
+            <ul class="tech-tags">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>KIS Open API</li>
+              <li>yfinance</li>
+              <li>YAML config</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DataScientistKyu/Finance" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Kyubin Choi · <a href="mailto:kyubin.choi@stonybrook.edu">kyubin.choi@stonybrook.edu</a></p>
+  </footer>
+</body>
+</html>
